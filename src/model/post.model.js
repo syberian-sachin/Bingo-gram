@@ -13,5 +13,9 @@ const postSchema = new mongoose.Schema({
         ref: "users",
         type: mongoose.Schema.Types.ObjectId,
         required: [true, "user id is required for creating an post"]
-    }
+    } 
 })
+
+const postModel = mongoose.model("posts", postSchema)
+
+module.exports = postModel
